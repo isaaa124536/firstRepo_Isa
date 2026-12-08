@@ -1,4 +1,4 @@
-Halo, nama saya Isa Fajar Raditya
+Halo, nama saya Isa Fajar Raditya.
 
 Ini adalah repository GitHub pertama saya yang dibuat dari PC lokal menggunakan Ubuntu.
 
